@@ -128,5 +128,17 @@
       "image": "/images/earrings4.jpg",
       "description": "Minimalist stud earrings for a clean, modern look."
     }
+  ],
+  "todos": [
+    {
+      "title": "Do Todo app in angular",
+      "completed": false,
+      "id": "XhYnlhEgtqo"
+    },
+    {
+      "title": "Do Admin page app in angular",
+      "completed": true,
+      "id": "sMRUHbzJlBU"
+    }
   ]
 }
